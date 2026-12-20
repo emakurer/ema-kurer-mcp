@@ -1,0 +1,51 @@
+{
+  "name": "@emakurer/mcp",
+  "version": "0.1.0",
+  "description": "Official-spec EMA Kurer Customer API v1 MCP Server (ema-mcp) and CLI (ema)",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "ema-mcp": "./dist/bin/ema-mcp.js",
+    "ema": "./dist/bin/ema.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/bin/ema-mcp.js dist/bin/ema.js",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "start:mcp": "node dist/bin/ema-mcp.js",
+    "start:cli": "node dist/bin/ema.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "commander": "^13.1.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  },
+  "keywords": [
+    "ema-kurer",
+    "mcp",
+    "model-context-protocol",
+    "cli",
+    "shipping",
+    "parcel",
+    "denmark"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/emakurer/ema-kurer-mcp.git"
+  },
+  "homepage": "https://emakurer.dk/integrationer/"
+}

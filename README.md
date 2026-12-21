@@ -37,7 +37,7 @@ npm test
   "mcpServers": {
     "ema-kurer": {
       "command": "npx",
-      "args": ["-y", "@emakurer/mcp", "ema-mcp"],
+      "args": ["-y", "-p", "@emakurer/mcp", "ema-mcp"],
       "env": {
         "EMA_API_KEY": "ema_test_your_key_here",
         "EMA_API_BASE_URL": "https://api.emakurer.dk"

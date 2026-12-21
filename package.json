@@ -47,5 +47,6 @@
     "type": "git",
     "url": "https://github.com/emakurer/ema-kurer-mcp.git"
   },
-  "homepage": "https://emakurer.dk/integrationer/"
+  "homepage": "https://emakurer.dk/integrationer/",
+  "author": "EMA Kurer ApS <kontakt@emakurer.dk>"
 }
